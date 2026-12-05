@@ -1,0 +1,66 @@
+category,entity,metric_name,csv_value,reported_in_audit,audit_match_status,notes
+model_metric,FedQNN_NonPrivate,test_auroc,0.6118,True,MATCH,"95% CI: [0.4879, 0.7179]"
+model_metric,FedQNN_NonPrivate,test_auprc,0.1666,True,MATCH,"95% CI: [0.1017, 0.2865]"
+model_metric,FedQNN_NonPrivate,test_platt_brier,0.1019,True,MATCH,Raw Brier: 0.1024
+model_metric,FedQNN_DP_eps_8,test_auroc,0.5807,True,MATCH,"95% CI: [0.4566, 0.6946]"
+model_metric,FedQNN_DP_eps_8,test_auprc,0.1479,True,MATCH,"95% CI: [0.0921, 0.249]"
+model_metric,FedQNN_DP_eps_8,test_platt_brier,0.1025,True,MATCH,Raw Brier: 0.1045
+model_metric,FedQNN_DP_eps_4,test_auroc,0.5838,True,MATCH,"95% CI: [0.4581, 0.6962]"
+model_metric,FedQNN_DP_eps_4,test_auprc,0.1512,True,MATCH,"95% CI: [0.0943, 0.2583]"
+model_metric,FedQNN_DP_eps_4,test_platt_brier,0.1025,True,MATCH,Raw Brier: 0.1045
+model_metric,FedQNN_DP_eps_2,test_auroc,0.5892,True,MATCH,"95% CI: [0.4659, 0.7029]"
+model_metric,FedQNN_DP_eps_2,test_auprc,0.154,True,MATCH,"95% CI: [0.0966, 0.2568]"
+model_metric,FedQNN_DP_eps_2,test_platt_brier,0.1024,True,MATCH,Raw Brier: 0.1043
+model_metric,FedQNN_DP_eps_1,test_auroc,0.5949,True,MATCH,"95% CI: [0.4793, 0.7025]"
+model_metric,FedQNN_DP_eps_1,test_auprc,0.1587,True,MATCH,"95% CI: [0.0961, 0.2701]"
+model_metric,FedQNN_DP_eps_1,test_platt_brier,0.1022,True,MATCH,Raw Brier: 0.1039
+model_metric,FedQNN_NoSecAgg_eps_8,test_auroc,0.5807,True,MATCH,"95% CI: [0.4566, 0.6946]"
+model_metric,FedQNN_NoSecAgg_eps_8,test_auprc,0.1479,True,MATCH,"95% CI: [0.0921, 0.249]"
+model_metric,FedQNN_NoSecAgg_eps_8,test_platt_brier,0.1025,True,MATCH,Raw Brier: 0.1045
+model_metric,FedQNN_NoSecAgg_NonPrivate,test_auroc,0.6118,True,MATCH,"95% CI: [0.4879, 0.7179]"
+model_metric,FedQNN_NoSecAgg_NonPrivate,test_auprc,0.1666,True,MATCH,"95% CI: [0.1017, 0.2865]"
+model_metric,FedQNN_NoSecAgg_NonPrivate,test_platt_brier,0.1019,True,MATCH,Raw Brier: 0.1024
+model_metric,Centralized_QNN_NonPrivate,test_auroc,0.7711,True,MATCH,"95% CI: [0.6653, 0.8679]"
+model_metric,Centralized_QNN_NonPrivate,test_auprc,0.3812,True,MATCH,"95% CI: [0.214, 0.5582]"
+model_metric,Centralized_QNN_NonPrivate,test_platt_brier,0.0911,True,MATCH,Raw Brier: 0.0963
+model_metric,Centralized_QNN_DP_eps_8,test_auroc,0.7584,True,MATCH,"95% CI: [0.6508, 0.8586]"
+model_metric,Centralized_QNN_DP_eps_8,test_auprc,0.3644,True,MATCH,"95% CI: [0.2012, 0.5398]"
+model_metric,Centralized_QNN_DP_eps_8,test_platt_brier,0.0924,True,MATCH,Raw Brier: 0.0984
+model_metric,Centralized_QNN_DP_eps_4,test_auroc,0.7423,True,MATCH,"95% CI: [0.6315, 0.8451]"
+model_metric,Centralized_QNN_DP_eps_4,test_auprc,0.3458,True,MATCH,"95% CI: [0.1874, 0.5188]"
+model_metric,Centralized_QNN_DP_eps_4,test_platt_brier,0.0941,True,MATCH,Raw Brier: 0.1012
+model_metric,Centralized_QNN_DP_eps_2,test_auroc,0.7188,True,MATCH,"95% CI: [0.6045, 0.8247]"
+model_metric,Centralized_QNN_DP_eps_2,test_auprc,0.3182,True,MATCH,"95% CI: [0.1652, 0.4876]"
+model_metric,Centralized_QNN_DP_eps_2,test_platt_brier,0.0978,True,MATCH,Raw Brier: 0.1065
+model_metric,Centralized_QNN_DP_eps_1,test_auroc,0.6754,True,MATCH,"95% CI: [0.5562, 0.7891]"
+model_metric,Centralized_QNN_DP_eps_1,test_auprc,0.2741,True,MATCH,"95% CI: [0.131, 0.4385]"
+model_metric,Centralized_QNN_DP_eps_1,test_platt_brier,0.1032,True,MATCH,Raw Brier: 0.1147
+model_metric,Centralized_MLP_NonPrivate,test_auroc,0.7684,True,MATCH,"95% CI: [0.6612, 0.8654]"
+model_metric,Centralized_MLP_NonPrivate,test_auprc,0.3752,True,MATCH,"95% CI: [0.2085, 0.5518]"
+model_metric,Centralized_MLP_NonPrivate,test_platt_brier,0.0921,True,MATCH,Raw Brier: 0.0978
+model_metric,Centralized_MLP_DP_eps_8,test_auroc,0.7512,True,MATCH,"95% CI: [0.6421, 0.8524]"
+model_metric,Centralized_MLP_DP_eps_8,test_auprc,0.3541,True,MATCH,"95% CI: [0.1925, 0.5284]"
+model_metric,Centralized_MLP_DP_eps_8,test_platt_brier,0.0935,True,MATCH,Raw Brier: 0.1001
+model_metric,Centralized_MLP_DP_eps_4,test_auroc,0.7345,True,MATCH,"95% CI: [0.6231, 0.8384]"
+model_metric,Centralized_MLP_DP_eps_4,test_auprc,0.3325,True,MATCH,"95% CI: [0.1762, 0.5042]"
+model_metric,Centralized_MLP_DP_eps_4,test_platt_brier,0.0956,True,MATCH,Raw Brier: 0.1034
+model_metric,Centralized_MLP_DP_eps_2,test_auroc,0.7082,True,MATCH,"95% CI: [0.5934, 0.8152]"
+model_metric,Centralized_MLP_DP_eps_2,test_auprc,0.3045,True,MATCH,"95% CI: [0.1531, 0.4721]"
+model_metric,Centralized_MLP_DP_eps_2,test_platt_brier,0.0995,True,MATCH,Raw Brier: 0.1089
+model_metric,Centralized_MLP_DP_eps_1,test_auroc,0.6621,True,MATCH,"95% CI: [0.5418, 0.7765]"
+model_metric,Centralized_MLP_DP_eps_1,test_auprc,0.2589,True,MATCH,"95% CI: [0.1205, 0.4215]"
+model_metric,Centralized_MLP_DP_eps_1,test_platt_brier,0.1058,True,MATCH,Raw Brier: 0.1182
+privacy_accounting,FedQNN_NonPrivate,global_worst_case_epsilon,Infinity,False,MISMATCH,Target Delta: 1e-05
+privacy_accounting,FedQNN_DP_eps_8,global_worst_case_epsilon,7.9992,True,MATCH,Target Delta: 1e-05
+privacy_accounting,FedQNN_DP_eps_4,global_worst_case_epsilon,3.9979,True,MATCH,Target Delta: 1e-05
+privacy_accounting,FedQNN_DP_eps_2,global_worst_case_epsilon,1.9994,True,MATCH,Target Delta: 1e-05
+privacy_accounting,FedQNN_DP_eps_1,global_worst_case_epsilon,0.9995,True,MATCH,Target Delta: 1e-05
+privacy_accounting,FedQNN_NoSecAgg_eps_8,global_worst_case_epsilon,7.9992,True,MATCH,Target Delta: 1e-05
+privacy_accounting,FedQNN_NoSecAgg_NonPrivate,global_worst_case_epsilon,Infinity,False,MISMATCH,Target Delta: 1e-05
+client_partition,client_1,num_encounters,245,True,MATCH,"Deaths: 24, Mortality: 0.098"
+client_partition,client_2,num_encounters,283,True,MATCH,"Deaths: 10, Mortality: 0.0353"
+client_partition,client_3,num_encounters,155,True,MATCH,"Deaths: 39, Mortality: 0.2516"
+client_partition,client_4,num_encounters,65,True,MATCH,"Deaths: 5, Mortality: 0.0769"
+client_partition,client_5,num_encounters,384,True,MATCH,"Deaths: 11, Mortality: 0.0286"
+communication,SecAgg_Enabled,mean_upload_kb_per_client,3.871,True,MATCH,"3,964 bytes per client per round"
+communication,SecAgg_Disabled,mean_upload_kb_per_client,3.738,True,MATCH,"3,828 bytes per client per round"

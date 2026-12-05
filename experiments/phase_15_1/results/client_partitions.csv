@@ -1,0 +1,6 @@
+client_id,num_encounters,num_unique_patients,num_deaths,mortality_rate,patient_count_ratio,encounter_count_ratio,sample_weight
+client_1,245,199,24,0.098,0.2161,0.2164,0.2164
+client_2,283,236,10,0.0353,0.2562,0.25,0.25
+client_3,155,126,39,0.2516,0.1368,0.1369,0.1369
+client_4,65,44,5,0.0769,0.0478,0.0574,0.0574
+client_5,384,316,11,0.0286,0.3431,0.3392,0.3392

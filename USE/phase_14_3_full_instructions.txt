@@ -1,0 +1,425 @@
+<USER_REQUEST>
+# PHASE 14.3 — Final Manuscript Correction, Scientific Consistency & Visual Quality Audit
+
+## Project
+**Privacy-Preserving Personalized Medical Prediction Using Hybrid Quantum-Classical Federated Learning**
+
+## Role
+Act as a senior IEEE journal/conference manuscript editor, LaTeX specialist, clinical machine-learning researcher, biostatistician, differential privacy auditor, and scientific figure-quality reviewer.
+
+Your task is to correct the Phase 14.2 manuscript using the actual LaTeX source and supporting experiment artifacts. Do not merely generate another audit report. Make the corrections, compile the manuscript, render every page, inspect the rendered pages, and deliver a verified final version.
+
+### 1. Files and preservation requirements
+
+Use these existing project files:
+
+- `IEEE_Research_Paper_FINAL.tex`
+- `IEEE_Research_Paper_FINAL.pdf`
+- `PHASE_14_2_FINAL_AUDIT.md`
+- Original experiment reports, logs, result tables, figures, and supporting source files.
+
+First inspect the actual project directory and identify the authoritative files.
+
+**Preserve all existing files. Never overwrite historical or Phase 14.2 artifacts.**
+
+Create the following new deliverables:
+
+1. `IEEE_Research_Paper_PHASE_14_3.tex`
+2. `IEEE_Research_Paper_PHASE_14_3.pdf`
+3. `PHASE_14_3_FINAL_AUDIT.md`
+4. `PHASE_14_3_VISUAL_INSPECTION.md`
+
+Do not commit or push to Git.
+
+---
+
+## 2. Critical PDF layout corrections
+
+The previous Phase 14.2 PDF contains visible layout defects. These must be fixed in the actual rendered PDF.
+
+### A. Page 5 — Raw Brier-score paragraph
+
+Locate Section VII-A, particularly the paragraph discussing:
+
+- MLP raw Brier score: 0.1621
+- QNN raw Brier score: 0.1106
+- Difference: −0.0516
+- Paired bootstrap p-value: 0.020
+- Bounded Pauli expectation values
+
+The paragraph currently has overlapping or compressed text.
+
+Requirements:
+
+- Rewrite the paragraph with concise scientific language.
+- Prevent text collision, overprinting, and column overflow.
+- Ensure mathematical expressions render correctly.
+- Maintain appropriate IEEE two-column spacing.
+- Do not change the reported values without checking the original experiment artifacts.
+
+Use this wording as the starting point:
+
+"The uncalibrated models exhibit different raw Brier scores on the test cohort. The MLP obtains a score of 0.1621, whereas the hybrid QNN obtains 0.1106 (paired difference −0.0516, p = 0.020). This is an empirical result on the evaluated test partition. Although Pauli expectation values are bounded in [−1, 1], the present experiment does not establish that this measurement range causes the observed difference. Controlled ablation studies would be required to isolate the effect of measurement scaling from network capacity and other architectural factors."
+
+### B. Page 6 — Federated communication paragraph
+
+This is the highest-priority layout defect.
+
+The previous PDF contains visibly corrupted text in Section VII-D. Numerical values and phrases are displaced or broken across columns.
+
+Rewrite the entire communication paragraph cleanly.
+
+Verify these figures against the original experiment artifacts:
+
+| Metric | Hybrid QNN | Classical MLP |
+|---|---:|---:|
+| Trainable parameters | 957 | 5,537 |
+| Serialized model-state payload | 8.15 KB | 29.5 KB |
+| Cumulative payload | 0.80 MB | 2.88 MB |
+| Payload reduction | 72.4% | — |
+
+The evaluated simulation uses 5 simulated clients and 10 communication rounds, with 100 total model-state transmissions.
+
+Suggested replacement:
+
+"The hybrid QNN contains 957 trainable parameters, compared with 5,537 for the classical MLP, corresponding to an 82.7% reduction in parameter count. In the simulated federated communication experiment involving five clients and ten rounds, the serialized model-state payload was 8.15 KB per transmission for the QNN and 29.5 KB for the MLP. Across the evaluated schedule, cumulative payload was approximately 0.80 MB and 2.88 MB, respectively, representing a 72.4% reduction for the QNN. These figures quantify serialized model-state payload only; optimizer states, cryptographic shares, masking data, transport metadata, and other protocol overheads were excluded."
+
+Important:
+- Do not force the paragraph into a narrow remaining column space.
+- Use suitable paragraph breaks or move the complete paragraph to the next column/page if necessary.
+- Do not use negative vertical spacing to conceal layout problems.
+- Avoid manually positioning text in ways that create new rendering defects.
+- Keep the table and surrounding text readable.
+
+### C. Inspect all other pages
+
+Inspect pages 1–8, not only pages 5 and 6.
+
+Check:
+
+- Text overlapping figures or tables.
+- Broken words and incorrect hyphenation.
+- Missing mathematical symbols.
+- Clipped equations.
+- References extending beyond the column.
+- Captions colliding with graphics.
+- Uneven or excessive whitespace.
+- Illegible font sizes.
+- Incorrect figure/table numbering.
+- Inconsistent margins and column widths.
+
+The final PDF must be visually readable at normal 100% zoom and when printed.
+
+---
+
+## 3. Correct abstract scientific framing
+
+The current abstract risks implying that the principal predictive results were obtained under differential privacy.
+
+Clearly distinguish:
+
+1. Non-private QNN/MLP predictive performance.
+2. Separate centralized DP-SGD privacy-utility experiments.
+3. Separate simulated federated optimization experiments.
+4. Independent secure aggregation simulation.
+5. Personalization experiments, if supported by actual reported results.
+
+The following results must be described as non-private if confirmed by the source experiment artifacts:
+
+- QNN AUROC: 0.7658
+- QNN AUPRC: 0.2957
+- QNN Platt-calibrated Brier: 0.0980
+- MLP AUROC: 0.7166
+- MLP AUPRC: 0.2722
+- MLP Platt-calibrated Brier: 0.0964
+
+Retain the paired bootstrap results:
+
+- ΔAUROC = +0.0491; 95% CI [−0.0409, 0.1393]; p = 0.290.
+- ΔAUPRC = +0.0235; 95% CI [−0.0843, 0.1256]; p = 0.624.
+
+Explicitly state that non-significant differences do not establish equivalence or non-inferiority.
+
+Suggested abstract framing:
+
+"The non-private hybrid QNN achieves an AUROC of 0.7658 and AUPRC of 0.2957, while the non-private classical MLP achieves 0.7166 and 0.2722, respectively. Paired patient-clustered bootstrap comparisons did not identify statistically significant differences in discrimination; these results do not establish equivalence or non-inferiority. Separate centralized DP-SGD experiments characterize privacy-utility trade-offs, while federated optimization and secure aggregation are evaluated in independent simulations."
+
+Integrate this naturally into the abstract. Do not simply append it as a disclaimer.
+
+---
+
+## 4. Clarify personalization claims
+
+The manuscript title and abstract emphasize personalized federated learning.
+
+Inspect the actual personalization implementation and experiment reports.
+
+Determine:
+
+- Whether personalization adapters were implemented.
+- Whether they were trained and evaluated.
+- Whether a quantitative comparison against a non-personalized model exists.
+- Whether client-level or hospital-level performance is reported.
+- Whether the evaluation is based on actual hospital identity or simulated client assignments.
+
+Rules:
+
+- Never invent personalization performance results.
+- Never claim personalization improves prediction without quantitative evidence.
+- If the adapters were evaluated, report the actual evaluation method and results.
+- If no valid quantitative evidence exists, describe personalization as an implemented or investigated component without claiming a demonstrated predictive benefit.
+- Clearly identify the five clients as simulated clients, not five independently validated hospitals.
+
+Make the abstract, contributions, architecture description, discussion, and conclusion consistent.
+
+---
+
+## 5. Correct statistical terminology
+
+Search the complete LaTeX source for:
+
+- "definitive"
+- "superior"
+- "comparable"
+- "equivalent"
+- "non-inferiority"
+- "statistically significant"
+- "predictive superiority"
+
+Apply scientifically appropriate wording.
+
+Preferred terminology:
+
+- "paired patient-clustered bootstrap analysis"
+- "no statistically significant difference was detected"
+- "the confidence interval includes zero"
+- "the study does not establish equivalence or non-inferiority"
+- "exploratory empirical findings"
+
+Do not claim that the QNN is statistically superior to the MLP based on the current non-significant AUROC and AUPRC comparisons.
+
+The raw Brier score comparison may be described as statistically significant only with its exact metric, direction, paired difference, and p-value clearly identified. Do not generalize this result into overall model superiority.
+
+---
+
+## 6. Improve figures and tables
+
+Inspect all figures and tables at their actual rendered size.
+
+### Figure 1 — Overall framework architecture
+
+Improve legibility without changing the scientific architecture.
+
+Ensure the diagram clearly distinguishes:
+
+- Local clinical data.
+- Classical representation encoder.
+- Quantum variational circuit.
+- Classification head.
+- Federated optimization.
+- Differential privacy.
+- Secure aggregation.
+- Local personalization/calibration components.
+
+Use consistent arrows, readable labels, and adequate spacing.
+
+Important: Visually distinguish separately evaluated modules from an end-to-end integrated implementation. Do not depict a fully integrated federated-DP pipeline as experimentally demonstrated.
+
+### Figure 2 — Quantum circuit
+
+Verify:
+
+- Four-qubit architecture.
+- Two variational layers.
+- 24 trainable variational angles.
+- Pauli-X and Pauli-Z expectation measurements.
+- Correct connection between classical encoder and quantum circuit.
+
+### Other figures
+
+Inspect ROC/PRC, privacy-utility, bootstrap distributions, calibration, and decision curve analysis.
+
+Ensure:
+
+- Axis labels are readable.
+- Legends do not overlap data.
+- Captions accurately describe the plotted experiment.
+- Figure numbering is consistent.
+- No fabricated or regenerated numerical results are introduced.
+
+### Tables
+
+Improve Table II, Table III, and Table IV readability.
+
+Use appropriate column widths, line wrapping, and spacing. Do not shrink the font excessively just to fit a table.
+
+---
+
+## 7. Verify privacy and security statements
+
+Maintain the following scientific boundaries:
+
+- Differential privacy is record/encounter-level, not lifetime patient-level.
+- The neighboring-dataset definition differs by one clinical encounter.
+- Do not imply patient-level DP.
+- Centralized DP-SGD experiments are separate from simulated federated optimization.
+- End-to-end federated DP with multi-round RDP composition remains future work unless source artifacts demonstrate otherwise.
+- Secure aggregation is an algorithmic simulation, not a production deployment.
+- Do not claim immunity against membership inference or model inversion.
+- Do not describe the simulated protocol as production-grade cryptographic security.
+
+Verify the reported ε and δ values against the actual training logs and accountant outputs. If an ε value cannot be verified, flag it instead of silently retaining it as verified.
+
+---
+
+## 8. Verify quantum machine-learning claims
+
+The manuscript must not claim quantum advantage.
+
+Preserve these distinctions:
+
+- Quantum circuit execution uses ideal statevector simulation.
+- No physical quantum processor experiment has been demonstrated.
+- The QNN has 957 trainable parameters.
+- The MLP has 5,537 trainable parameters.
+- Fewer parameters do not automatically establish lower computational cost or superior predictive performance.
+- Do not claim quantum speedup, quantum supremacy, or clinical superiority.
+
+Retain the XGBoost benchmark result of AUROC 0.8445 only if it is supported by the original experiment artifacts, and clearly identify it as a separate benchmark rather than an equivalent DP or federated experiment.
+
+---
+
+## 9. Verify decision curve analysis
+
+Retain the exploratory DCA framing.
+
+Check:
+
+- The threshold range.
+- Treat-All and Treat-None comparisons.
+- Calibrated versus uncalibrated predictions.
+- Table IV values against the source results.
+- The net benefit calculation and plotted trajectories.
+
+Do not claim that the DCA proves clinical effectiveness, reduced interventions, or improved patient survival.
+
+Clearly identify the retrospective test-set analysis as exploratory.
+
+---
+
+## 10. Reference and citation audit
+
+Inspect all 26 references.
+
+Verify:
+
+- Every in-text citation has a corresponding bibliography entry.
+- No bibliography entry is unused unless intentionally included.
+- Citation numbers match the correct sources.
+- IEEE reference formatting is consistent.
+- Hyperlinks work where applicable.
+- No placeholder references or fabricated bibliographic details remain.
+
+Do not invent missing DOI numbers, page numbers, author names, or publication information.
+
+Flag anything that cannot be independently verified.
+
+---
+
+## 11. LaTeX compilation and visual verification
+
+Use the existing IEEE conference document class and preserve the two-column format.
+
+Compile using the project's available LaTeX engine, preferably the existing Tectonic workflow if it is already configured.
+
+After compilation:
+
+1. Confirm that the compiler exits successfully.
+2. Confirm that there are no unresolved references or citations.
+3. Confirm that the final PDF has the intended page count.
+4. Render every page into a high-resolution PNG.
+5. Open and inspect every rendered page.
+6. Specifically inspect pages 1, 4, 5, 6, 7, and 8 at full resolution.
+7. Inspect the page transitions and column breaks around pages 5 and 6.
+8. Check that no text, figure, table, or equation is clipped.
+9. Recompile after every visual correction.
+10. Render and inspect the final output again after the last change.
+
+Do not certify the PDF based only on a successful LaTeX compilation or text extraction.
+
+The final visual audit must use the actual rendered PDF pages.
+
+---
+
+## 12. Final audit report
+
+Create `PHASE_14_3_FINAL_AUDIT.md` containing:
+
+1. Executive summary.
+2. Files inspected.
+3. Corrections implemented.
+4. Abstract consistency audit.
+5. Personalization evidence audit.
+6. Statistical claim audit.
+7. Differential privacy audit.
+8. Secure aggregation audit.
+9. Quantum claim audit.
+10. Communication payload verification.
+11. Figure and table audit.
+12. Citation audit.
+13. Compilation logs and result.
+14. Final PDF page count.
+15. Page-by-page visual inspection results.
+16. Remaining limitations.
+17. Final submission recommendation.
+
+Create `PHASE_14_3_VISUAL_INSPECTION.md` containing a page-by-page checklist with:
+
+- Page number.
+- Figures/tables/sections inspected.
+- Layout defects detected.
+- Corrections applied.
+- Final visual status.
+
+Use only three possible audit verdicts:
+
+**A — Ready for submission review:** All critical scientific and visual issues have been corrected and verified.
+
+**B — Conditional approval:** Remaining issues are clearly identified and require correction before submission.
+
+**C — Not ready:** Critical scientific, numerical, citation, or visual defects remain.
+
+Do not automatically assign verdict A. The verdict must follow the actual evidence.
+
+---
+
+## 13. Final execution rules
+
+- Do not fabricate data, results, references, or experiments.
+- Do not change the cohort counts, model metrics, confidence intervals, p-values, or privacy budgets without source verification.
+- Do not silently remove important scientific limitations.
+- Do not claim external validation.
+- Do not claim real hospital deployment.
+- Do not claim physical quantum hardware execution.
+- Do not claim end-to-end federated DP unless demonstrated in the source artifacts.
+- Do not overwrite previous versions.
+- Do not commit or push to Git.
+- Do not declare success merely because the PDF compiles.
+
+## Final response required
+
+When finished, report:
+
+1. Exact files created.
+2. Exact page count.
+3. Whether the page 5 and page 6 defects are visibly fixed.
+4. Whether all eight pages were visually inspected.
+5. Whether all scientific and numerical claims were source-verified.
+6. Any remaining issues.
+7. The final audit verdict.
+
+**Begin with inspection of the actual source files and experiment artifacts. Then execute the corrections and full visual audit.**Do the changes in same file dont create new pdf or tex file
+</USER_REQUEST>
+<ADDITIONAL_METADATA>
+The current local time is: 2026-11-20T09:47:15+05:30.
+</ADDITIONAL_METADATA>

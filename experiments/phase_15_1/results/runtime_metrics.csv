@@ -1,0 +1,8 @@
+experiment,total_runtime_s,mean_round_time_s,rounds,model_parameters,secagg_enabled
+FedQNN_NonPrivate,90.95,9.09,10,957,True
+FedQNN_DP_eps_8,440.09,37.68,10,957,True
+FedQNN_DP_eps_4,380.3,34.78,10,957,True
+FedQNN_DP_eps_2,403.73,39.83,10,957,True
+FedQNN_DP_eps_1,394.1,39.31,10,957,True
+FedQNN_NoSecAgg_eps_8,399.29,35.04,10,957,False
+FedQNN_NoSecAgg_NonPrivate,54.24,5.42,10,957,False

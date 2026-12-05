@@ -1,0 +1,60 @@
+experiment:
+  name: "phase_15_1_integrated_federated_dp_qnn"
+  description: "Integrated Federated Hybrid Quantum-Classical Learning with DP-SGD and Secure Aggregation"
+  author: "Ayush Srivastava"
+  date: "2026-11-20"
+  random_seed: 42
+
+dataset:
+  data_dir: "data/processed_landmark"
+  landmark_window_minutes: 1440
+  feature_count: 41
+  train_encounters: 1132
+  train_unique_patients: 921
+  train_deaths: 89
+  val_encounters: 234
+  test_encounters: 241
+  test_deaths: 28
+
+model:
+  type: "HybridQNN"
+  input_dim: 41
+  num_qubits: 4
+  circuit_depth: 2
+  entanglement: "strongly_entangling"
+  device_name: "default.qubit"
+  encoder_params: 772
+  quantum_params: 24
+  head_params: 161
+  total_params: 957
+
+federated:
+  num_clients: 5
+  client_ids: ["client_1", "client_2", "client_3", "client_4", "client_5"]
+  num_rounds: 10
+  local_epochs: 1
+  nominal_batch_size: 32
+  learning_rate: 0.01
+  aggregation_rule: "fedavg"
+  aggregation_weighting: "sample_count"
+
+differential_privacy:
+  privacy_unit: "clinical_encounter_record"
+  clipping_norm: 1.0
+  target_delta: 1.0e-5
+  target_epsilons: [1.0, 2.0, 4.0, 8.0]
+  poisson_subsampling: true
+  accountant: "rdp"
+
+secure_aggregation:
+  enabled: true
+  protocol: "bonawitz_shamir_v2"
+  threshold_ratio: 0.60
+  threshold_k: 3
+  max_dropouts: 2
+  prime: 2147483647
+
+evaluation:
+  bootstrap_replicates: 1000
+  random_seed: 42
+  metrics: ["auroc", "auprc", "brier_score", "platt_brier", "ece", "sensitivity", "specificity", "precision", "recall", "f1"]

@@ -1,0 +1,267 @@
+{
+  "qnn_adapter_eps_inf": {
+    "target_delta": 1e-05,
+    "clients": {
+      "client_1": {
+        "sample_rate": 0.125,
+        "fed_steps": 80,
+        "adapt_steps": 40,
+        "total_steps": 120,
+        "fed_sigma": 0.0,
+        "adapt_sigma": 0.0,
+        "achieved_epsilon": 0.0
+      },
+      "client_2": {
+        "sample_rate": 0.1111111111111111,
+        "fed_steps": 90,
+        "adapt_steps": 45,
+        "total_steps": 135,
+        "fed_sigma": 0.0,
+        "adapt_sigma": 0.0,
+        "achieved_epsilon": 0.0
+      },
+      "client_3": {
+        "sample_rate": 0.2,
+        "fed_steps": 50,
+        "adapt_steps": 25,
+        "total_steps": 75,
+        "fed_sigma": 0.0,
+        "adapt_sigma": 0.0,
+        "achieved_epsilon": 0.0
+      },
+      "client_4": {
+        "sample_rate": 0.3333333333333333,
+        "fed_steps": 30,
+        "adapt_steps": 15,
+        "total_steps": 45,
+        "fed_sigma": 0.0,
+        "adapt_sigma": 0.0,
+        "achieved_epsilon": 0.0
+      },
+      "client_5": {
+        "sample_rate": 0.08333333333333333,
+        "fed_steps": 120,
+        "adapt_steps": 60,
+        "total_steps": 180,
+        "fed_sigma": 0.0,
+        "adapt_sigma": 0.0,
+        "achieved_epsilon": 0.0
+      }
+    },
+    "worst_case_epsilon": 0.0,
+    "best_case_epsilon": 0.0,
+    "mean_epsilon": 0.0
+  },
+  "qnn_adapter_eps_8.0": {
+    "target_delta": 1e-05,
+    "clients": {
+      "client_1": {
+        "sample_rate": 0.125,
+        "fed_steps": 80,
+        "adapt_steps": 40,
+        "total_steps": 120,
+        "fed_sigma": 1.6782148742675778,
+        "adapt_sigma": 1.6782148742675778,
+        "achieved_epsilon": 3.0149378765115036
+      },
+      "client_2": {
+        "sample_rate": 0.1111111111111111,
+        "fed_steps": 90,
+        "adapt_steps": 45,
+        "total_steps": 135,
+        "fed_sigma": 1.6782148742675778,
+        "adapt_sigma": 1.6782148742675778,
+        "achieved_epsilon": 2.785088249883293
+      },
+      "client_3": {
+        "sample_rate": 0.2,
+        "fed_steps": 50,
+        "adapt_steps": 25,
+        "total_steps": 75,
+        "fed_sigma": 1.6782148742675778,
+        "adapt_sigma": 1.6782148742675778,
+        "achieved_epsilon": 4.153527899748954
+      },
+      "client_4": {
+        "sample_rate": 0.3333333333333333,
+        "fed_steps": 30,
+        "adapt_steps": 15,
+        "total_steps": 45,
+        "fed_sigma": 1.6782148742675778,
+        "adapt_sigma": 1.6782148742675778,
+        "achieved_epsilon": 5.921326706825125
+      },
+      "client_5": {
+        "sample_rate": 0.08333333333333333,
+        "fed_steps": 120,
+        "adapt_steps": 60,
+        "total_steps": 180,
+        "fed_sigma": 1.6782148742675778,
+        "adapt_sigma": 1.6782148742675778,
+        "achieved_epsilon": 2.2988427374795126
+      }
+    },
+    "worst_case_epsilon": 5.921326706825125,
+    "best_case_epsilon": 2.2988427374795126,
+    "mean_epsilon": 3.6347446940896773
+  },
+  "qnn_adapter_eps_4.0": {
+    "target_delta": 1e-05,
+    "clients": {
+      "client_1": {
+        "sample_rate": 0.125,
+        "fed_steps": 80,
+        "adapt_steps": 40,
+        "total_steps": 120,
+        "fed_sigma": 2.8300230407714846,
+        "adapt_sigma": 2.8300230407714846,
+        "achieved_epsilon": 1.4726608247614958
+      },
+      "client_2": {
+        "sample_rate": 0.1111111111111111,
+        "fed_steps": 90,
+        "adapt_steps": 45,
+        "total_steps": 135,
+        "fed_sigma": 2.8300230407714846,
+        "adapt_sigma": 2.8300230407714846,
+        "achieved_epsilon": 1.3611534777212788
+      },
+      "client_3": {
+        "sample_rate": 0.2,
+        "fed_steps": 50,
+        "adapt_steps": 25,
+        "total_steps": 75,
+        "fed_sigma": 2.8300230407714846,
+        "adapt_sigma": 2.8300230407714846,
+        "achieved_epsilon": 2.0379934500452332
+      },
+      "client_4": {
+        "sample_rate": 0.3333333333333333,
+        "fed_steps": 30,
+        "adapt_steps": 15,
+        "total_steps": 45,
+        "fed_sigma": 2.8300230407714846,
+        "adapt_sigma": 2.8300230407714846,
+        "achieved_epsilon": 2.9496791864614313
+      },
+      "client_5": {
+        "sample_rate": 0.08333333333333333,
+        "fed_steps": 120,
+        "adapt_steps": 60,
+        "total_steps": 180,
+        "fed_sigma": 2.8300230407714846,
+        "adapt_sigma": 2.8300230407714846,
+        "achieved_epsilon": 1.125853540331625
+      }
+    },
+    "worst_case_epsilon": 2.9496791864614313,
+    "best_case_epsilon": 1.125853540331625,
+    "mean_epsilon": 1.7894680958642126
+  },
+  "qnn_adapter_eps_2.0": {
+    "target_delta": 1e-05,
+    "clients": {
+      "client_1": {
+        "sample_rate": 0.125,
+        "fed_steps": 80,
+        "adapt_steps": 40,
+        "total_steps": 120,
+        "fed_sigma": 5.0329515075683595,
+        "adapt_sigma": 5.0329515075683595,
+        "achieved_epsilon": 0.7352388081732273
+      },
+      "client_2": {
+        "sample_rate": 0.1111111111111111,
+        "fed_steps": 90,
+        "adapt_steps": 45,
+        "total_steps": 135,
+        "fed_sigma": 5.0329515075683595,
+        "adapt_sigma": 5.0329515075683595,
+        "achieved_epsilon": 0.680495311775831
+      },
+      "client_3": {
+        "sample_rate": 0.2,
+        "fed_steps": 50,
+        "adapt_steps": 25,
+        "total_steps": 75,
+        "fed_sigma": 5.0329515075683595,
+        "adapt_sigma": 5.0329515075683595,
+        "achieved_epsilon": 1.013672004874279
+      },
+      "client_4": {
+        "sample_rate": 0.3333333333333333,
+        "fed_steps": 30,
+        "adapt_steps": 15,
+        "total_steps": 45,
+        "fed_sigma": 5.0329515075683595,
+        "adapt_sigma": 5.0329515075683595,
+        "achieved_epsilon": 1.4700653998384305
+      },
+      "client_5": {
+        "sample_rate": 0.08333333333333333,
+        "fed_steps": 120,
+        "adapt_steps": 60,
+        "total_steps": 180,
+        "fed_sigma": 5.0329515075683595,
+        "adapt_sigma": 5.0329515075683595,
+        "achieved_epsilon": 0.5654117202805536
+      }
+    },
+    "worst_case_epsilon": 1.4700653998384305,
+    "best_case_epsilon": 0.5654117202805536,
+    "mean_epsilon": 0.8929766489884644
+  },
+  "qnn_adapter_eps_1.0": {
+    "target_delta": 1e-05,
+    "clients": {
+      "client_1": {
+        "sample_rate": 0.125,
+        "fed_steps": 80,
+        "adapt_steps": 40,
+        "total_steps": 120,
+        "fed_sigma": 9.263367462158204,
+        "adapt_sigma": 9.263367462158204,
+        "achieved_epsilon": 0.36798478131676876
+      },
+      "client_2": {
+        "sample_rate": 0.1111111111111111,
+        "fed_steps": 90,
+        "adapt_steps": 45,
+        "total_steps": 135,
+        "fed_sigma": 9.263367462158204,
+        "adapt_sigma": 9.263367462158204,
+        "achieved_epsilon": 0.3408283852049377
+      },
+      "client_3": {
+        "sample_rate": 0.2,
+        "fed_steps": 50,
+        "adapt_steps": 25,
+        "total_steps": 75,
+        "fed_sigma": 9.263367462158204,
+        "adapt_sigma": 9.263367462158204,
+        "achieved_epsilon": 0.5056832628300956
+      },
+      "client_4": {
+        "sample_rate": 0.3333333333333333,
+        "fed_steps": 30,
+        "adapt_steps": 15,
+        "total_steps": 45,
+        "fed_sigma": 9.263367462158204,
+        "adapt_sigma": 9.263367462158204,
+        "achieved_epsilon": 0.7322979388661932
+      },
+      "client_5": {
+        "sample_rate": 0.08333333333333333,
+        "fed_steps": 120,
+        "adapt_steps": 60,
+        "total_steps": 180,
+        "fed_sigma": 9.263367462158204,
+        "adapt_sigma": 9.263367462158204,
+        "achieved_epsilon": 0.2838744467976014
+      }
+    },
+    "worst_case_epsilon": 0.7322979388661932,
+    "best_case_epsilon": 0.2838744467976014,
+    "mean_epsilon": 0.44613376300311935
+  }
+}

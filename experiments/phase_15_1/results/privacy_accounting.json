@@ -1,0 +1,352 @@
+{
+  "FedQNN_NonPrivate": {
+    "privacy_unit": "clinical_encounter_record",
+    "target_delta": 1e-05,
+    "clipping_norm": 1.0,
+    "poisson_subsampling": true,
+    "accountant": "rdp",
+    "clients": {
+      "client_1": {
+        "sample_rate": 0.125,
+        "steps_per_round": 8,
+        "total_steps_executed": 80,
+        "noise_multiplier": 0.0,
+        "achieved_epsilon": "Infinity",
+        "achieved_delta": 1e-05
+      },
+      "client_2": {
+        "sample_rate": 0.111111,
+        "steps_per_round": 9,
+        "total_steps_executed": 90,
+        "noise_multiplier": 0.0,
+        "achieved_epsilon": "Infinity",
+        "achieved_delta": 1e-05
+      },
+      "client_3": {
+        "sample_rate": 0.2,
+        "steps_per_round": 5,
+        "total_steps_executed": 50,
+        "noise_multiplier": 0.0,
+        "achieved_epsilon": "Infinity",
+        "achieved_delta": 1e-05
+      },
+      "client_4": {
+        "sample_rate": 0.333333,
+        "steps_per_round": 3,
+        "total_steps_executed": 30,
+        "noise_multiplier": 0.0,
+        "achieved_epsilon": "Infinity",
+        "achieved_delta": 1e-05
+      },
+      "client_5": {
+        "sample_rate": 0.083333,
+        "steps_per_round": 12,
+        "total_steps_executed": 120,
+        "noise_multiplier": 0.0,
+        "achieved_epsilon": "Infinity",
+        "achieved_delta": 1e-05
+      }
+    },
+    "global_worst_case_epsilon": "Infinity"
+  },
+  "FedQNN_DP_eps_8": {
+    "privacy_unit": "clinical_encounter_record",
+    "target_delta": 1e-05,
+    "clipping_norm": 1.0,
+    "poisson_subsampling": true,
+    "accountant": "rdp",
+    "clients": {
+      "client_1": {
+        "sample_rate": 0.125,
+        "steps_per_round": 8,
+        "total_steps_executed": 80,
+        "noise_multiplier": 1.0596,
+        "achieved_epsilon": 7.9992,
+        "achieved_delta": 1e-05
+      },
+      "client_2": {
+        "sample_rate": 0.111111,
+        "steps_per_round": 9,
+        "total_steps_executed": 90,
+        "noise_multiplier": 1.0242,
+        "achieved_epsilon": 7.9923,
+        "achieved_delta": 1e-05
+      },
+      "client_3": {
+        "sample_rate": 0.2,
+        "steps_per_round": 5,
+        "total_steps_executed": 50,
+        "noise_multiplier": 1.2262,
+        "achieved_epsilon": 7.9941,
+        "achieved_delta": 1e-05
+      },
+      "client_4": {
+        "sample_rate": 0.333333,
+        "steps_per_round": 3,
+        "total_steps_executed": 30,
+        "noise_multiplier": 1.4514,
+        "achieved_epsilon": 7.9949,
+        "achieved_delta": 1e-05
+      },
+      "client_5": {
+        "sample_rate": 0.083333,
+        "steps_per_round": 12,
+        "total_steps_executed": 120,
+        "noise_multiplier": 0.9454,
+        "achieved_epsilon": 7.9931,
+        "achieved_delta": 1e-05
+      }
+    },
+    "global_worst_case_epsilon": 7.9992
+  },
+  "FedQNN_DP_eps_4": {
+    "privacy_unit": "clinical_encounter_record",
+    "target_delta": 1e-05,
+    "clipping_norm": 1.0,
+    "poisson_subsampling": true,
+    "accountant": "rdp",
+    "clients": {
+      "client_1": {
+        "sample_rate": 0.125,
+        "steps_per_round": 8,
+        "total_steps_executed": 80,
+        "noise_multiplier": 1.6138,
+        "achieved_epsilon": 3.9979,
+        "achieved_delta": 1e-05
+      },
+      "client_2": {
+        "sample_rate": 0.111111,
+        "steps_per_round": 9,
+        "total_steps_executed": 90,
+        "noise_multiplier": 1.543,
+        "achieved_epsilon": 3.9951,
+        "achieved_delta": 1e-05
+      },
+      "client_3": {
+        "sample_rate": 0.2,
+        "steps_per_round": 5,
+        "total_steps_executed": 50,
+        "noise_multiplier": 1.9482,
+        "achieved_epsilon": 3.9916,
+        "achieved_delta": 1e-05
+      },
+      "client_4": {
+        "sample_rate": 0.333333,
+        "steps_per_round": 3,
+        "total_steps_executed": 30,
+        "noise_multiplier": 2.4023,
+        "achieved_epsilon": 3.9929,
+        "achieved_delta": 1e-05
+      },
+      "client_5": {
+        "sample_rate": 0.083333,
+        "steps_per_round": 12,
+        "total_steps_executed": 120,
+        "noise_multiplier": 1.3867,
+        "achieved_epsilon": 3.9931,
+        "achieved_delta": 1e-05
+      }
+    },
+    "global_worst_case_epsilon": 3.9979
+  },
+  "FedQNN_DP_eps_2": {
+    "privacy_unit": "clinical_encounter_record",
+    "target_delta": 1e-05,
+    "clipping_norm": 1.0,
+    "poisson_subsampling": true,
+    "accountant": "rdp",
+    "clients": {
+      "client_1": {
+        "sample_rate": 0.125,
+        "steps_per_round": 8,
+        "total_steps_executed": 80,
+        "noise_multiplier": 2.6855,
+        "achieved_epsilon": 1.9934,
+        "achieved_delta": 1e-05
+      },
+      "client_2": {
+        "sample_rate": 0.111111,
+        "steps_per_round": 9,
+        "total_steps_executed": 90,
+        "noise_multiplier": 2.5488,
+        "achieved_epsilon": 1.9908,
+        "achieved_delta": 1e-05
+      },
+      "client_3": {
+        "sample_rate": 0.2,
+        "steps_per_round": 5,
+        "total_steps_executed": 50,
+        "noise_multiplier": 3.3301,
+        "achieved_epsilon": 1.9928,
+        "achieved_delta": 1e-05
+      },
+      "client_4": {
+        "sample_rate": 0.333333,
+        "steps_per_round": 3,
+        "total_steps_executed": 30,
+        "noise_multiplier": 4.1992,
+        "achieved_epsilon": 1.9994,
+        "achieved_delta": 1e-05
+      },
+      "client_5": {
+        "sample_rate": 0.083333,
+        "steps_per_round": 12,
+        "total_steps_executed": 120,
+        "noise_multiplier": 2.2363,
+        "achieved_epsilon": 1.9971,
+        "achieved_delta": 1e-05
+      }
+    },
+    "global_worst_case_epsilon": 1.9994
+  },
+  "FedQNN_DP_eps_1": {
+    "privacy_unit": "clinical_encounter_record",
+    "target_delta": 1e-05,
+    "clipping_norm": 1.0,
+    "poisson_subsampling": true,
+    "accountant": "rdp",
+    "clients": {
+      "client_1": {
+        "sample_rate": 0.125,
+        "steps_per_round": 8,
+        "total_steps_executed": 80,
+        "noise_multiplier": 4.7656,
+        "achieved_epsilon": 0.9995,
+        "achieved_delta": 1e-05
+      },
+      "client_2": {
+        "sample_rate": 0.111111,
+        "steps_per_round": 9,
+        "total_steps_executed": 90,
+        "noise_multiplier": 4.5312,
+        "achieved_epsilon": 0.9921,
+        "achieved_delta": 1e-05
+      },
+      "client_3": {
+        "sample_rate": 0.2,
+        "steps_per_round": 5,
+        "total_steps_executed": 50,
+        "noise_multiplier": 6.0156,
+        "achieved_epsilon": 0.993,
+        "achieved_delta": 1e-05
+      },
+      "client_4": {
+        "sample_rate": 0.333333,
+        "steps_per_round": 3,
+        "total_steps_executed": 30,
+        "noise_multiplier": 7.6562,
+        "achieved_epsilon": 0.9988,
+        "achieved_delta": 1e-05
+      },
+      "client_5": {
+        "sample_rate": 0.083333,
+        "steps_per_round": 12,
+        "total_steps_executed": 120,
+        "noise_multiplier": 3.9453,
+        "achieved_epsilon": 0.9922,
+        "achieved_delta": 1e-05
+      }
+    },
+    "global_worst_case_epsilon": 0.9995
+  },
+  "FedQNN_NoSecAgg_eps_8": {
+    "privacy_unit": "clinical_encounter_record",
+    "target_delta": 1e-05,
+    "clipping_norm": 1.0,
+    "poisson_subsampling": true,
+    "accountant": "rdp",
+    "clients": {
+      "client_1": {
+        "sample_rate": 0.125,
+        "steps_per_round": 8,
+        "total_steps_executed": 80,
+        "noise_multiplier": 1.0596,
+        "achieved_epsilon": 7.9992,
+        "achieved_delta": 1e-05
+      },
+      "client_2": {
+        "sample_rate": 0.111111,
+        "steps_per_round": 9,
+        "total_steps_executed": 90,
+        "noise_multiplier": 1.0242,
+        "achieved_epsilon": 7.9923,
+        "achieved_delta": 1e-05
+      },
+      "client_3": {
+        "sample_rate": 0.2,
+        "steps_per_round": 5,
+        "total_steps_executed": 50,
+        "noise_multiplier": 1.2262,
+        "achieved_epsilon": 7.9941,
+        "achieved_delta": 1e-05
+      },
+      "client_4": {
+        "sample_rate": 0.333333,
+        "steps_per_round": 3,
+        "total_steps_executed": 30,
+        "noise_multiplier": 1.4514,
+        "achieved_epsilon": 7.9949,
+        "achieved_delta": 1e-05
+      },
+      "client_5": {
+        "sample_rate": 0.083333,
+        "steps_per_round": 12,
+        "total_steps_executed": 120,
+        "noise_multiplier": 0.9454,
+        "achieved_epsilon": 7.9931,
+        "achieved_delta": 1e-05
+      }
+    },
+    "global_worst_case_epsilon": 7.9992
+  },
+  "FedQNN_NoSecAgg_NonPrivate": {
+    "privacy_unit": "clinical_encounter_record",
+    "target_delta": 1e-05,
+    "clipping_norm": 1.0,
+    "poisson_subsampling": true,
+    "accountant": "rdp",
+    "clients": {
+      "client_1": {
+        "sample_rate": 0.125,
+        "steps_per_round": 8,
+        "total_steps_executed": 80,
+        "noise_multiplier": 0.0,
+        "achieved_epsilon": "Infinity",
+        "achieved_delta": 1e-05
+      },
+      "client_2": {
+        "sample_rate": 0.111111,
+        "steps_per_round": 9,
+        "total_steps_executed": 90,
+        "noise_multiplier": 0.0,
+        "achieved_epsilon": "Infinity",
+        "achieved_delta": 1e-05
+      },
+      "client_3": {
+        "sample_rate": 0.2,
+        "steps_per_round": 5,
+        "total_steps_executed": 50,
+        "noise_multiplier": 0.0,
+        "achieved_epsilon": "Infinity",
+        "achieved_delta": 1e-05
+      },
+      "client_4": {
+        "sample_rate": 0.333333,
+        "steps_per_round": 3,
+        "total_steps_executed": 30,
+        "noise_multiplier": 0.0,
+        "achieved_epsilon": "Infinity",
+        "achieved_delta": 1e-05
+      },
+      "client_5": {
+        "sample_rate": 0.083333,
+        "steps_per_round": 12,
+        "total_steps_executed": 120,
+        "noise_multiplier": 0.0,
+        "achieved_epsilon": "Infinity",
+        "achieved_delta": 1e-05
+      }
+    },
+    "global_worst_case_epsilon": "Infinity"
+  }
+}
